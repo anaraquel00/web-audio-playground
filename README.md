@@ -2,38 +2,66 @@
 
 Independent browser audio experiments using the Web Audio API and digital signal processing concepts.
 
-## Current status
+[English](#english) | [Português](#português)
 
-Repository foundation only. The repository currently contains governance and documentation files, with no application implementation or validated feature claims.
+## English
 
-## Scope
+### Current status
 
-Planned work includes small audio experiments with reproducible behavior and browser validation. This foundation contains documentation only; no audio implementation or measured performance is claimed.
+Documentation foundation only. Experiment 001 is planned; no audio player, loudness meter, benchmark results or validated features are implemented or claimed.
 
-## Working principles
+### Experiments
 
-- Human-led decisions, explicit acceptance criteria, AI assistance where useful, and independent review.
-- Evidence-based validation with actual commands and results; test-driven verification where applicable.
-- PASS / HOLD / FAIL gate decisions before a change is proposed for merge.
+| ID | Experiment | Status |
+| --- | --- | --- |
+| 001 | [Blind Listening Lab](experiments/001-blind-listening-lab/README.md) | Planned |
 
-Use original or properly licensed audio assets and synthetic test signals. Future audio changes should state browser support, playback or latency assumptions, and listening or automated verification performed.
+The first experiment explores blind A/B listening with synchronized playback, static loudness matching, randomized identities and local result export. It is an independent educational project, not a feature of the commercial RQS Studio.
 
-## Security and independence
+### Working principles
 
-This project is independent of commercial RQS work. Never use proprietary RQS Studio code, production systems, real customer data, or credentials. Use synthetic data and independent implementations. See `SECURITY.md` and `AGENTS.md`.
+- Human-led requirements and acceptance criteria, AI assistance where useful, independent review.
+- Small, reproducible increments and explicit evidence of the owner's contribution.
+- Synthetic or explicitly cleared public assets; no proprietary audio or private reports in Git.
+- Local-first experiments; no cloud services, remote AI APIs or production connections.
+- Report PASS / HOLD / FAIL with observed evidence, limitations and actual commands. No merge without human authorization.
 
-## Contributing
+Read [contribution guidelines](CONTRIBUTING.md), [agent instructions](AGENTS.md), [security policy](SECURITY.md) and the [learning evidence template](docs/learning-evidence-template.md).
 
-See `CONTRIBUTING.md` for pull request and validation expectations. Human authorization is required before merging.
+## Português
 
-## License
+### Estado atual
+
+Fundação documental. O experimento 001 está planejado; nenhum player, medidor de loudness, resultado de benchmark ou funcionalidade validada é declarado.
+
+### Experimentos
+
+| ID | Experimento | Estado |
+| --- | --- | --- |
+| 001 | [Laboratório de escuta cega](experiments/001-blind-listening-lab/README.md) | Planejado |
+
+O primeiro experimento investiga escuta cega A/B, reprodução sincronizada, compensação estática de volume percebido, identidades aleatórias e exportação local. É um projeto educacional independente, não uma funcionalidade do RQS Studio comercial.
+
+### Princípios
+
+- Requisitos e decisões humanas, assistência de IA quando útil, revisão independente.
+- Incrementos reproduzíveis e evidências explícitas da contribuição humana.
+- Ativos sintéticos ou autorizados para publicação; sem áudio proprietário ou relatórios privados no Git.
+- Execução local; sem serviços cloud, APIs remotas de IA ou conexões de produção.
+- Registrar PASS / HOLD / FAIL com evidências observadas, limitações e comandos reais. Não realizar merge sem autorização humana.
+
+Consulte [contribuição](CONTRIBUTING.md), [instruções dos agentes](AGENTS.md), [segurança](SECURITY.md) e [modelo de evidências de aprendizagem](docs/learning-evidence-template.md).
+
+## License / Licença
 
 Copyright (c) 2026 Ana Raquel de Holanda Barros.
 
 Original source code and associated software documentation are licensed under the MIT License. Audio recordings, samples, music and other media are not included unless explicitly licensed.
 
+O código-fonte original e a documentação de software associada são licenciados sob MIT. Gravações, amostras, músicas e outras mídias não estão incluídas, salvo licença explícita.
+
 SPDX-License-Identifier: MIT
 
-See [LICENSE](LICENSE) for the applicable terms.
+See [LICENSE](LICENSE). No license is granted to proprietary RQS Studio assets, commercial infrastructure, trademarks, literary works outside the stated scope, or third-party materials without appropriate rights.
 
-No license is granted by this repository to proprietary RQS Studio assets, commercial infrastructure, trademarks, music, literary works outside the stated scope, or third-party materials without appropriate rights.
+Nenhuma licença é concedida a ativos proprietários do RQS Studio, infraestrutura comercial, marcas, obras literárias fora do escopo ou materiais de terceiros sem os direitos correspondentes.
